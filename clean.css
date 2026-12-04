@@ -556,3 +556,35 @@ td small{font-size:15px!important}
 @keyframes diffUp{from{opacity:0;transform:translateY(56px) scale(.97);box-shadow:0 0 0 rgba(60,40,20,0)}to{opacity:1;transform:none;box-shadow:0 20px 40px -18px rgba(60,40,20,.3)}}
 @media(prefers-reduced-motion:reduce){.diff-grid .svc-box{opacity:1!important;animation:none!important}}
 .diff-grid .svc-box>p{text-wrap:nowrap!important;font-size:clamp(15px,1.15vw,18px)!important}@media(max-width:780px){.diff-grid .svc-box>p{text-wrap:balance!important}.diff-grid .svc-box>p br{display:none}}
+
+/* 2026-12-04 方針改定 */
+.compare-table.two .cmp-row{grid-template-columns:220px 1fr!important}
+@media(max-width:780px){.compare-table.two .cmp-row{grid-template-columns:1fr!important}}
+.plan-table.annual{margin:34px auto 0;max-width:880px}
+#annual .plan-table.annual{margin-top:0}
+.plan-table.annual th:first-child{width:30%}
+.plan-table.annual th:nth-child(2){width:70%}
+.plan-table.annual td.yen{white-space:normal}
+.monitor-band{background:#fdf1c9;text-align:center;padding:64px 0}
+.monitor-band h2{font-family:"Noto Serif JP",serif;color:#193546;font-size:clamp(24px,3.4vw,38px);margin:0 0 16px}
+.monitor-band p{font-size:18px;line-height:2;color:#193546;margin:0 0 26px}
+.plan-table.annual th,.plan-table.annual td,.plan-table.annual td.yen,.plan-table.annual td.note{white-space:normal!important;word-break:normal;overflow-wrap:anywhere}
+.plan-table.annual td.note{font-weight:500!important;line-height:1.9}
+@media(max-width:780px){.plan-table.annual th:first-child{width:32%}.plan-table.annual th:nth-child(2){width:68%}.plan-table.annual thead th:nth-child(2){width:68%}.worry-grid{grid-template-columns:minmax(0,1fr)!important}}
+.plan-table td.note,.plan-table td[colspan]{white-space:normal!important}
+@media(max-width:780px){.worry-section .worry-grid{grid-template-columns:minmax(0,1fr)!important}}
+/* 2026-12-04 トップのファーストビュー */
+.hero .hero-grid{min-height:min(760px,calc(100vh - 125px))}
+.hero .hero-content h1{font-family:"Noto Serif JP","Noto Serif CJK JP",serif!important;font-weight:600!important;font-size:clamp(38px,5.2vw,82px)!important;line-height:1.55!important;letter-spacing:.04em;margin:0 0 30px!important}
+.hero .hero-content h1 .ph{display:block;white-space:nowrap}
+.hero .hero-content h1 em{font-style:normal;color:#f7e3a1}
+.hero .hero-content .hero-lead{font-size:clamp(19px,1.7vw,26px)!important;letter-spacing:.06em;margin-bottom:44px!important}
+.hero .hero-lead .sp-br{display:none}
+.hero .hero-actions .button{font-size:17px;padding:20px 38px}
+@media(max-width:780px){.hero .hero-grid{min-height:0}.hero .hero-content h1{font-size:clamp(32px,10vw,46px)!important}.hero .hero-lead .sp-br{display:inline}.hero .hero-actions .button{padding:16px 20px;font-size:15px}}
+@media(max-width:780px){.topbar-note{display:none}.hero .hero-slides{height:300px!important;min-height:0!important}.hero .hero-photo{height:300px!important;min-height:0!important}.hero .hero-content{padding-top:24px!important}.hero .hero-content h1{margin-bottom:16px!important}.hero .hero-content .hero-lead{margin-bottom:24px!important}}
+@media(max-width:780px){.hero .hero-slide:first-child{object-position:50% 4%!important;transform-origin:50% 0}}
+.works-sample{margin-top:84px}
+.works-label{font-family:"Noto Serif JP",serif;font-size:24px;color:#193546;text-align:center;margin:44px 0 22px}
+#works .works-grid{grid-template-columns:minmax(0,640px)!important;justify-content:center}
+.works-sample + .works-grid{grid-template-columns:minmax(0,640px)!important;justify-content:center}
