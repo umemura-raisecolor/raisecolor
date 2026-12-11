@@ -264,8 +264,7 @@
         #voice .vc-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .7s}
         #voice .vc-photo:hover img{transform:scale(1.05)}
         #voice .vc-tag{display:inline-block;padding:6px 16px;border-radius:999px;background:#fdf7e2;border:1px solid rgba(229,184,75,.4);color:#8a621c;font-size:.85rem;font-weight:700}
-        #voice .vc-lead{position:relative;margin:18px 0 22px;padding-left:44px;font-family:"Shippori Mincho",var(--serif);font-weight:700;font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.5;color:#2d2a26}
-        #voice .vc-lead::before{content:"\201C";position:absolute;left:0;top:-6px;font-family:"Cormorant Garamond",serif;font-size:3.6rem;line-height:1;color:#c8963e}
+        #voice .vc-lead{position:relative;margin:18px 0 22px;font-family:"Shippori Mincho",var(--serif);font-weight:700;font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.5;color:#2d2a26}
         #voice .vc-lead span{display:inline-block}
         #voice .vc-text p{margin:0 0 .8em;font-size:1.02rem;line-height:1.9}
         #voice .vc-mark{background:linear-gradient(transparent 58%,rgba(229,184,75,.38) 58%);font-weight:500}
@@ -280,6 +279,7 @@
         #voice .voice-nav button{font:inherit;font-size:.95rem;padding:12px 22px;border-radius:999px;border:1px solid rgba(229,184,75,.45);background:#fff;color:#2d2a26;cursor:pointer;transition:background .3s,color .3s}
         #voice .voice-nav button[aria-current="true"]{background:#2d2a26;border-color:#2d2a26;color:#fff}
         @media(max-width:860px){#voice .vc-card{padding:30px 20px;border-radius:24px}#voice .vc-main{gap:30px}#voice .vc-photo{max-width:320px}#voice .vc-ring{display:none}#voice .vc-text p{font-size:1rem}}
+        #voice .vc-badge span{margin-left:6px;letter-spacing:.1em;color:#fff6d0}
         #voice .vc-badge{position:absolute;z-index:1;top:-16px;left:-20px;padding:10px 20px;border-radius:16px;transform:rotate(-3deg);background:linear-gradient(90deg,#b88530,#d9aa45);color:#fff;font-weight:700;font-size:1rem;box-shadow:0 10px 25px -5px rgba(200,150,62,.45)}
         #voice .vc-photo div.vc-badge{aspect-ratio:auto;overflow:visible;border:0;position:absolute}
         #voice .vc-en{display:flex;align-items:center;justify-content:center;gap:12px}
@@ -298,7 +298,7 @@
       <div class="container">
         <div class="vc-head"><span class="vc-en">Customer Voice</span><h2>お客様の声</h2><p>ご依頼いただいたお客様から届いた、嬉しいお声をご紹介します</p></div>
         <div class="vc-stage">
-          <article class="vc-card on"><div class="vc-main"><div class="vc-photo"><div class="vc-badge">仕上がりに大変満足</div><div><img src="voice-aya.jpg?v=2" alt="アーヤ様" width="900" height="1125" loading="lazy"></div></div><div class="vc-text"><span class="vc-tag">LP制作</span><h3 class="vc-lead"><span>お願いして</span><span>本当によかった</span></h3><p>えみさん、この度は<span class="vc-mark">素敵なLPを作成してくださり</span>、本当にありがとうございました。</p><p>ご対応も早く、こちらの希望を一つひとつ丁寧に聞いてくださり、細かな部分まで配慮していただけたことがとても嬉しかったです。</p><p>私が伝えたい想いやサービスの魅力を汲み取り、素敵な形にしてくださり、仕上がりにも大変満足しています。</p><p>また、こちらからの修正や要望にも快く対応してくださり、<span class="vc-mark">安心してお任せすることができました</span>。</p><p>丁寧なお仕事はもちろん、えみさんのお人柄や誠実さも感じられ、<span class="vc-mark">お願いして本当によかった</span>と思っています。</p><p>これからLPを作成したいと考えている方にも、ぜひおすすめしたいです。</p><p>また機会がありましたら、ぜひお願いしたいと思います。</p><p>本当にありがとうございました。</p><p class="vc-name">アーヤ 様<span>合同会社びりーぶ</span></p></div></div></article>
+          <article class="vc-card on"><div class="vc-main"><div class="vc-photo"><div class="vc-badge">満足度 <span role="img" aria-label="星5つ">★★★★★</span></div><div><img src="voice-aya.jpg?v=2" alt="アーヤ様" width="900" height="1125" loading="lazy"></div></div><div class="vc-text"><span class="vc-tag">LP制作</span><h3 class="vc-lead"><span>お願いして</span><span>本当によかった</span></h3><p>えみさん、この度は<span class="vc-mark">素敵なLPを作成してくださり</span>、本当にありがとうございました。</p><p>ご対応も早く、こちらの希望を一つひとつ丁寧に聞いてくださり、細かな部分まで配慮していただけたことがとても嬉しかったです。</p><p>私が伝えたい想いやサービスの魅力を汲み取り、素敵な形にしてくださり、仕上がりにも大変満足しています。</p><p>また、こちらからの修正や要望にも快く対応してくださり、<span class="vc-mark">安心してお任せすることができました</span>。</p><p>丁寧なお仕事はもちろん、えみさんのお人柄や誠実さも感じられ、<span class="vc-mark">お願いして本当によかった</span>と思っています。</p><p>これからLPを作成したいと考えている方にも、ぜひおすすめしたいです。</p><p>また機会がありましたら、ぜひお願いしたいと思います。</p><p>本当にありがとうございました。</p><p class="vc-name">アーヤ 様<span>合同会社びりーぶ</span></p></div></div></article>
           <article class="vc-card vc-blank"><svg class="voice-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#222" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 27c0-10 5-16 12-16s12 6 12 16c0 8-5 15-12 15s-12-7-12-15z"/><path d="M20 25c8 0 16-3 19-9 1 4 3 7 5 8M20 25c-2 9-3 14-7 18M44 25c1 9 3 14 7 18M10 59c2-10 10-14 17-15M54 59c-2-10-10-14-17-15"/></svg><h3>一般社団法人 Shine Seeds Lab 様<span>LP制作・予約システム</span></h3><p>お声は準備中です。</p></article>
         </div>
         <div class="voice-nav"><button type="button" aria-current="true">アーヤ 様</button><button type="button">Shine Seeds Lab 様</button></div>
