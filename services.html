@@ -77,32 +77,34 @@
     <section class="section care2">
       <style>
         .care2{background:#faf8f3}
-        .care2 .care2-title{font-family:var(--serif);font-size:clamp(25px,3.6vw,42px);font-weight:600;color:#1a2a4a;text-align:center;margin:0 0 48px;line-height:1.5;text-wrap:balance}
-        .care2-box{border:1px solid #dccfae}
+        .care2 .container{width:min(1320px,calc(100% - 48px))}
+        .care2 .care2-title{font-family:var(--serif);font-size:clamp(25px,3.2vw,44px);font-weight:600;color:#1a2a4a;text-align:center;margin:0 0 40px;line-height:1.5;text-wrap:balance}
+        .care2-title span{display:inline-block}
+        .care2-box{border:1px solid #dccfae;container-type:inline-size}
         .care2-row{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
-        .care2-row:first-child{grid-template-columns:1.12fr .88fr}
-        .care2-row span.ph{display:inline-block}.care2-title span{display:inline-block}
         .care2-row+.care2-row{border-top:1px solid #dccfae}
-        .care2-visual{position:relative;aspect-ratio:991/700;align-self:center}
-        .care2-visual .navy{position:absolute;left:6.9%;right:0;top:12.8%;bottom:0;background:#1a2a4a}
+        .care2-visual{position:relative;width:100%;min-width:0;min-height:24.9cqw}
+        .care2-visual .navy{position:absolute;left:6.9%;right:0;top:13%;bottom:0;background:#1a2a4a}
         .care2-visual .main{position:absolute;left:0;top:0;width:88%;height:85%;object-fit:cover;object-position:35% 50%;display:block}
-        .care2-visual .sub{position:absolute;left:64.4%;top:47.2%;width:31.8%;height:44.6%;object-fit:cover;border:5px solid #fff;box-shadow:0 10px 22px -10px rgba(20,30,60,.5);box-sizing:border-box}
-        .care2-photo{position:relative;min-height:320px}
-        .care2-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
-        .care2-text{padding:44px 36px 40px;align-self:center;text-align:center}
-        .care2-en{margin:0 0 12px;color:#a8843f;font-weight:700;letter-spacing:.06em;font-size:15px}
-        .care2-text h3{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 18px;margin:0 0 20px;font-family:var(--serif);font-size:clamp(25px,2.8vw,34px);font-weight:700;color:#1a2a4a;line-height:1.45}
-        .care2-text h3 small{font-family:var(--sans);font-size:14px;font-weight:500;color:#6d5a2c;border:1px solid #c9a85e;border-radius:99px;padding:3px 16px}
-        .care2-lead{margin:0 0 14px;color:#a4492c;font-weight:700;font-size:clamp(18px,1.7vw,21px);line-height:1.7;text-wrap:balance}
-        .care2-text p.care2-body{margin:0 0 22px;color:#333c47;font-size:16.5px;line-height:1.95}
-        .care2-text ul{list-style:none;width:fit-content;max-width:100%;margin:0 auto;padding:0;text-align:left}
-        .care2-text li{position:relative;padding:5px 0 5px 22px;font-size:17px;font-weight:600;color:#1a2a4a}
-        .care2-text li::before{content:"";position:absolute;left:3px;top:50%;width:7px;height:7px;margin-top:-3.5px;border-radius:50%;background:#1a2a4a}
-        .care2-badge b{display:inline-block;margin-left:8px;color:#f0d493;font-size:22px}
-        .care2-badge b em{font-style:normal;font-size:38px;margin:0 2px;line-height:1.2}
-        .care2-badge span{display:block;margin-top:8px;background:#c9a85e;color:#1a2a4a;padding:3px 22px;font-size:17px}
-        .care2-badge{display:inline-block;margin-top:26px;min-width:220px;background:#1a2a4a;border:2px solid #c9a85e;color:#fff;text-align:center;padding:14px 28px;font-weight:700;font-size:17px;line-height:1.6}
-        @media(max-width:860px){.care2-row,.care2-row:first-child{grid-template-columns:1fr}.care2-visual{aspect-ratio:991/620}.care2-text{padding:30px 20px 34px}.care2-photo{order:-1;min-height:0;aspect-ratio:4/3}.care2-badge{display:block;min-width:0}}
+        .care2-visual .sub{position:absolute;left:64.6%;top:47.6%;width:31.4%;height:44%;object-fit:cover;border:5px solid #fff;box-shadow:0 10px 22px -10px rgba(20,30,60,.5);box-sizing:border-box}
+        .care2-photo{position:relative}
+        .care2-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 40%}
+        .care2-text{padding:22px 2.4cqw;align-self:center;text-align:left;min-width:0}
+        .care2-en{margin:0 0 6px;color:#a8843f;font-weight:700;letter-spacing:.04em;font-size:clamp(13px,1.05cqw,16px)}
+        .care2-text h3{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin:0 0 8px;font-family:var(--serif);font-size:clamp(24px,2.15cqw,36px);font-weight:700;color:#1a2a4a;line-height:1.45}
+        .care2-text h3 small{font-family:var(--sans);font-size:13px;font-weight:500;color:#6d5a2c;border:1px solid #c9a85e;border-radius:99px;padding:2px 14px}
+        .care2-lead{margin:0 0 8px;color:#a4492c;font-weight:700;font-size:clamp(16px,1.3cqw,21px);line-height:1.6}
+        .care2-lead .ph{display:inline-block}
+        .care2-text p.care2-body{margin:0 0 12px;color:#333c47;font-size:clamp(14.5px,1.05cqw,16.5px);line-height:1.7}
+        .care2-text ul{list-style:none;margin:0;padding:0}
+        .care2-text li{position:relative;padding:1px 0 1px 18px;font-size:clamp(14.5px,1.1cqw,17px);font-weight:600;color:#1a2a4a;line-height:1.75}
+        .care2-text li::before{content:"";position:absolute;left:2px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:#1a2a4a}
+        .care2-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+        .care2-badge{background:#1a2a4a;border:2px solid #c9a85e;color:#fff;text-align:center;padding:12px clamp(14px,1.7cqw,28px);font-weight:700;font-size:clamp(14px,1.05cqw,17px);line-height:1.6;white-space:nowrap}
+        .care2-badge b{display:inline-block;margin-left:6px;color:#f0d493;font-size:1.15em}
+        .care2-badge b em{font-family:var(--serif);font-style:normal;font-size:1.65em;margin:0 1px;line-height:1.2}
+        .care2-badge span{display:block;margin-top:6px;background:#c9a85e;color:#1a2a4a;padding:2px 14px}
+        @media(max-width:900px){.care2-row{grid-template-columns:1fr}.care2-visual{min-height:0;aspect-ratio:991/620}.care2-text{padding:26px 20px 30px}.care2-photo{order:-1;aspect-ratio:4/3}.care2-text p.care2-body{margin-bottom:16px}.care2-foot{display:block}.care2-badge{margin-top:20px}}
       </style>
       <div class="container">
         <h2 class="care2-title"><span>公開したあとも、</span><span>一緒に育てていく。</span></h2>
@@ -112,7 +114,7 @@
             <div class="care2-text"><p class="care2-en">CONTENT &amp; BLOGGING</p><h3>文章作成・ブログ運用</h3><p class="care2-lead"><span class="ph">想いを言葉にして、</span><span class="ph">新しいお客様との</span><span class="ph">出会いを広げる。</span></p><p class="care2-body">ホームページの文章から、ブログ記事の作成・更新まで。あなたの想いを伝わる言葉にして、見つけてもらう入り口を増やします。</p><ul><li>ヒアリングから原稿を作成</li><li>ブログページの追加と記事の執筆・更新</li><li>チラシやSNSの文章作成</li><li>記事の執筆は都度ご相談</li></ul></div>
           </article>
           <article class="care2-row">
-            <div class="care2-text"><p class="care2-en">MAINTENANCE &amp; SUPPORT</p><h3>保守・修正サポート<small>ご希望の方へ</small></h3><p class="care2-lead"><span class="ph">公開後もずっと寄り添う、</span><span class="ph">安心のパートナーシップ</span></p><p class="care2-body">月1回の点検とレポートで見守ります。動作の確認やアクセス状況のご報告、ちょっとした修正もお任せください。</p><ul><li>月1回の点検とレポート</li><li>修正対応 月1回まで</li><li>表示・予約・メールの動作確認</li><li>アクセス解析レポート（毎月）</li><li>1年ごとの契約更新</li></ul><div class="care2-badge">サーバー代込み <b>月<em>5,980</em>円</b><span>月1回点検＆修正対応</span></div></div>
+            <div class="care2-text"><p class="care2-en">MAINTENANCE &amp; SUPPORT</p><h3>保守・修正サポート<small>ご希望の方へ</small></h3><p class="care2-lead"><span class="ph">公開後もずっと寄り添う、</span><span class="ph">安心のパートナーシップ</span></p><p class="care2-body">月1回の点検とレポートで見守ります。動作の確認やアクセス状況のご報告、ちょっとした修正もお任せください。</p><div class="care2-foot"><ul><li>月1回の点検とレポート</li><li>修正対応 月1回まで</li><li>表示・予約・メールの動作確認</li><li>アクセス解析レポート（毎月）</li><li>1年ごとの契約更新</li></ul><div class="care2-badge">サーバー代込み <b>月<em>5,980</em>円</b><span>月1回点検＆修正対応</span></div></div></div>
             <div class="care2-photo"><img src="care-woman.jpg" alt="明るいオフィスでパソコンに向かう女性" loading="lazy"></div>
           </article>
         </div>
