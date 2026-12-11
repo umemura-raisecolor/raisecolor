@@ -220,26 +220,32 @@
 
     <section class="section" id="voice">
       <style>
-        .voice-track{max-width:760px;margin:0 auto;display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0}
+        #voice{background:#fff3c4}
+        .voice-track{max-width:1120px;margin:0 auto;display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0}
         .voice-track::-webkit-scrollbar{display:none}
-        .voice-card{box-sizing:border-box;flex:0 0 100%;min-width:0;scroll-snap-align:start;background:#fff;border-radius:16px;border:1px solid #e3e8ec;padding:36px 40px;display:flex;flex-direction:column}
-        .voice-head{display:flex;align-items:center;gap:16px;margin-bottom:20px}
-        .voice-icon{width:60px;height:60px;flex:none}
-        .voice-photo{width:88px;height:88px;border-radius:50%;object-fit:cover;flex:none}
-        .voice-head h3{margin:0;font-size:1.15rem;line-height:1.6}
-        .voice-head span{display:block;font-size:.9rem;color:#5b6770;font-weight:400}
-        .voice-card p{margin:0 0 .7em;font-size:1.05rem;line-height:1.95}
-        .voice-card .voice-empty{margin:auto;text-align:center;color:#8a949c}
-        .voice-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:20px}
-        .voice-nav button{font:inherit;font-size:.95rem;padding:10px 22px;border-radius:999px;border:1px solid #c7ced4;background:#fff;color:#1d2b36;cursor:pointer}
+        .voice-card{box-sizing:border-box;flex:0 0 100%;min-width:0;scroll-snap-align:start;display:flex;flex-direction:column}
+        .voice-feature{display:grid;grid-template-columns:minmax(0,46%) minmax(0,1fr);gap:48px;align-items:center}
+        .voice-photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:24px}
+        .voice-lead{margin:0 0 24px;font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.6;color:var(--ink)}
+        .voice-lead span{display:inline-block}
+        .voice-card .voice-body p{margin:0 0 .7em;font-size:1.05rem;line-height:1.95}
+        .voice-card .voice-body .voice-name{margin:24px 0 0;font-size:1.35rem;font-weight:700;line-height:1.6}
+        .voice-name span{display:block;font-size:.95rem;font-weight:400;color:#5b6770}
+        .voice-blank{background:#fff;border-radius:24px;padding:36px;justify-content:center;align-items:center;text-align:center}
+        .voice-icon{width:96px;height:96px}
+        .voice-blank h3{margin:16px 0 8px;font-size:1.2rem;line-height:1.6}
+        .voice-blank h3 span{display:block;font-size:.9rem;font-weight:400;color:#5b6770}
+        .voice-blank p{margin:0;color:#7c868e}
+        .voice-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:32px}
+        .voice-nav button{font:inherit;font-size:.95rem;padding:10px 22px;border-radius:999px;border:1px solid #d9c98a;background:#fff;color:#1d2b36;cursor:pointer}
         .voice-nav button[aria-current="true"]{background:#1d2b36;border-color:#1d2b36;color:#fff}
-        @media(max-width:600px){.voice-card{padding:26px 22px}.voice-card p{font-size:1rem}}
+        @media(max-width:800px){.voice-feature{grid-template-columns:minmax(0,1fr);gap:24px}.voice-lead{margin-bottom:16px}.voice-card .voice-body p{font-size:1rem}}
       </style>
       <div class="container">
         <div class="section-heading"><h2>お客様の声</h2></div>
         <div class="voice-track">
-          <article class="voice-card"><div class="voice-head"><img class="voice-photo" src="voice-aya.jpg" alt="アーヤ様" width="88" height="88" loading="lazy"><h3>アーヤ 様<span>合同会社びりーぶ／LP制作</span></h3></div><p>えみさん、この度は素敵なLPを作成してくださり、本当にありがとうございました。</p><p>ご対応も早く、こちらの希望を一つひとつ丁寧に聞いてくださり、細かな部分まで配慮していただけたことがとても嬉しかったです。</p><p>私が伝えたい想いやサービスの魅力を汲み取り、素敵な形にしてくださり、仕上がりにも大変満足しています。</p><p>また、こちらからの修正や要望にも快く対応してくださり、安心してお任せすることができました。</p><p>丁寧なお仕事はもちろん、えみさんのお人柄や誠実さも感じられ、お願いして本当によかったと思っています。</p><p>これからLPを作成したいと考えている方にも、ぜひおすすめしたいです。</p><p>また機会がありましたら、ぜひお願いしたいと思います。</p><p>本当にありがとうございました。</p></article>
-          <article class="voice-card"><div class="voice-head"><svg class="voice-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#222" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 27c0-10 5-16 12-16s12 6 12 16c0 8-5 15-12 15s-12-7-12-15z"/><path d="M20 25c8 0 16-3 19-9 1 4 3 7 5 8M20 25c-2 9-3 14-7 18M44 25c1 9 3 14 7 18M10 59c2-10 10-14 17-15M54 59c-2-10-10-14-17-15"/></svg><h3>一般社団法人 Shine Seeds Lab 様<span>LP制作・予約システム</span></h3></div><p class="voice-empty">お声は準備中です。</p></article>
+          <article class="voice-card voice-feature"><img class="voice-photo" src="voice-aya.jpg?v=2" alt="アーヤ様" width="900" height="1125" loading="lazy"><div class="voice-body"><h3 class="voice-lead"><span>お願いして</span><span>本当によかった</span></h3><p>えみさん、この度は素敵なLPを作成してくださり、本当にありがとうございました。</p><p>ご対応も早く、こちらの希望を一つひとつ丁寧に聞いてくださり、細かな部分まで配慮していただけたことがとても嬉しかったです。</p><p>私が伝えたい想いやサービスの魅力を汲み取り、素敵な形にしてくださり、仕上がりにも大変満足しています。</p><p>また、こちらからの修正や要望にも快く対応してくださり、安心してお任せすることができました。</p><p>丁寧なお仕事はもちろん、えみさんのお人柄や誠実さも感じられ、お願いして本当によかったと思っています。</p><p>これからLPを作成したいと考えている方にも、ぜひおすすめしたいです。</p><p>また機会がありましたら、ぜひお願いしたいと思います。</p><p>本当にありがとうございました。</p><p class="voice-name">アーヤ 様<span>合同会社びりーぶ／LP制作</span></p></div></article>
+          <article class="voice-card voice-blank"><svg class="voice-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#222" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 27c0-10 5-16 12-16s12 6 12 16c0 8-5 15-12 15s-12-7-12-15z"/><path d="M20 25c8 0 16-3 19-9 1 4 3 7 5 8M20 25c-2 9-3 14-7 18M44 25c1 9 3 14 7 18M10 59c2-10 10-14 17-15M54 59c-2-10-10-14-17-15"/></svg><h3>一般社団法人 Shine Seeds Lab 様<span>LP制作・予約システム</span></h3><p>お声は準備中です。</p></article>
         </div>
         <div class="voice-nav"><button type="button" aria-current="true">アーヤ 様</button><button type="button">Shine Seeds Lab 様</button></div>
       </div>
