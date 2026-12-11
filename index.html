@@ -253,9 +253,9 @@
         #voice .vc-en{display:block;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:#a67828;font-size:1.1rem}
         #voice .vc-head h2{font-family:"Shippori Mincho",var(--serif);color:#2d2a26;margin:4px 0 12px;letter-spacing:.06em;font-size:clamp(2rem,4vw,2.65rem)!important}
         #voice .vc-head p{margin:0;color:#59534b;font-size:1rem}
-        #voice .vc-stage{display:grid;max-width:940px;margin:0 auto}
-        #voice .vc-card{grid-area:1/1;position:relative;box-sizing:border-box;min-width:0;background:#fff;border:1px solid rgba(229,184,75,.3);border-radius:32px;padding:56px;box-shadow:0 24px 60px -15px rgba(166,120,40,.18),0 8px 24px -8px rgba(45,42,38,.08);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .45s,transform .45s,visibility .45s}
-        #voice .vc-card.on{opacity:1;visibility:visible;transform:none}
+        #voice .vc-stage{overflow:hidden;padding:4px 0 44px}
+        #voice .vc-track{display:flex;gap:24px;align-items:stretch}
+        #voice .vc-card{flex:0 0 min(800px,84%);min-width:0;position:relative;box-sizing:border-box;background:#fff;border:1px solid rgba(229,184,75,.3);border-radius:32px;padding:56px;box-shadow:0 16px 36px -16px rgba(166,120,40,.25)}
         #voice .vc-main{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
         #voice .vc-photo{position:relative;max-width:460px;width:100%;margin:0 auto}
         #voice .vc-photo::before{content:"";position:absolute;inset:-12px -12px 12px 12px;border:1.5px solid rgba(200,150,62,.5);border-radius:24px;transition:transform .5s}
@@ -271,15 +271,8 @@
         #voice .vc-text p{text-wrap:balance;word-break:auto-phrase;line-break:strict}
         #voice .vc-text .vc-name{text-align:center;margin:0 0 28px;font-family:"Shippori Mincho",var(--serif);font-size:1.35rem;font-weight:700;line-height:1.6}
         #voice .vc-name span{display:block;font-family:var(--sans);font-size:.95rem;font-weight:400;color:#59534b}
-        #voice .vc-blank{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-        #voice .voice-icon{width:110px;height:110px}
-        #voice .vc-blank h3{margin:20px 0 8px;font-family:"Shippori Mincho",var(--serif);font-size:1.3rem;line-height:1.7}
-        #voice .vc-blank h3 span{display:block;font-family:var(--sans);font-size:.9rem;font-weight:400;color:#59534b}
-        #voice .vc-blank p{margin:0;color:#8c8479}
-        #voice .voice-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:36px}
-        #voice .voice-nav button{font:inherit;font-size:.95rem;padding:12px 22px;border-radius:999px;border:1px solid rgba(229,184,75,.45);background:#fff;color:#2d2a26;cursor:pointer;transition:background .3s,color .3s}
-        #voice .voice-nav button[aria-current="true"]{background:#2d2a26;border-color:#2d2a26;color:#fff}
-        @media(max-width:860px){#voice .vc-card{padding:30px 20px;border-radius:24px}#voice .vc-main{gap:6px}#voice .vc-photo{max-width:320px}#voice .vc-ring{display:none}#voice .vc-text p{font-size:1rem}}
+        #voice .vc-text p.vc-wait{text-align:center;color:#8c8479}
+        @media(max-width:860px){#voice .vc-track{gap:12px}#voice .vc-card{flex-basis:80%;padding:30px 11px;border-radius:24px}#voice .vc-main{gap:6px}#voice .vc-photo{max-width:320px}#voice .vc-ring{display:none}#voice .vc-text p{font-size:1rem}}
         #voice .vc-badge span{margin-left:6px;letter-spacing:.1em;color:#fff6d0}
         #voice .vc-badge{position:absolute;z-index:1;top:-16px;left:-20px;padding:10px 20px;border-radius:16px;transform:rotate(-3deg);background:linear-gradient(90deg,#b88530,#d9aa45);color:#fff;font-weight:700;font-size:1rem;box-shadow:0 10px 25px -5px rgba(200,150,62,.45)}
         #voice .vc-photo div.vc-badge{aspect-ratio:auto;overflow:visible;border:0;position:absolute}
@@ -293,7 +286,7 @@
         #voice .vc-photo div.vc-badge{top:-22px;left:-28px;bottom:auto;transform:rotate(-8deg);white-space:nowrap;border-radius:999px;padding:12px 28px;font-size:1.15rem;border:3px solid #fff}
         #voice .vc-photo .vc-twinkle{position:absolute;z-index:2;color:#e0a92e;animation:vc-spark 3s ease-in-out infinite;pointer-events:none}
         @keyframes vc-glow{50%{transform:scale(1.08)}}
-        @media(max-width:860px){#voice .vc-photo{max-width:420px}#voice .vc-photo::before{inset:-40px -30px}#voice .vc-photo div.vc-badge{font-size:1rem;padding:10px 20px;left:-8px;top:-18px}}
+        @media(max-width:860px){#voice .vc-photo{max-width:420px}#voice .vc-photo::before{inset:-40px -30px}#voice .vc-photo div.vc-badge{font-size:.82rem;padding:6px 11px;left:-8px;top:-22px}}
         @media(prefers-reduced-motion:reduce){#voice .vc-photo::before,#voice .vc-photo .vc-twinkle{animation:none}}
       </style>
       <div class="vc-deco" aria-hidden="true">
@@ -304,19 +297,33 @@
       </div>
       <div class="container">
         <div class="vc-head"><span class="vc-en">Customer Voice</span><h2>お客様の声</h2><p>ご依頼いただいたお客様から届いた、嬉しいお声をご紹介します</p></div>
-        <div class="vc-stage">
-          <article class="vc-card on"><div class="vc-main"><div class="vc-photo"><svg class="vc-twinkle" style="top:24%;left:-9%;width:38px;height:38px;animation-delay:0s" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/></svg><svg class="vc-twinkle" style="top:16%;right:-9%;width:26px;height:26px;animation-delay:0.9s" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/></svg><svg class="vc-twinkle" style="top:52%;left:-12%;width:20px;height:20px;animation-delay:1.7s" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/></svg><svg class="vc-twinkle" style="bottom:12%;right:-11%;width:34px;height:34px;animation-delay:0.4s" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/></svg><svg class="vc-twinkle" style="top:-5%;right:12%;width:16px;height:16px;animation-delay:2.2s" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/></svg><div class="vc-frame"><div><img src="voice-aya-wide.jpg" alt="アーヤ様" width="1200" height="1200" loading="lazy"></div></div><div class="vc-badge">満足度 <span role="img" aria-label="星5つ">★★★★★</span></div></div><div class="vc-text"><p class="vc-name">アーヤ 様<span>合同会社びりーぶ／LP制作</span></p><h3 class="vc-lead"><span>お願いして</span><span>本当によかった</span></h3><p>えみさん、この度は<span class="vc-mark">素敵なLPを作成してくださり</span>、本当にありがとうございました。</p><p>ご対応も早く、こちらの希望を一つひとつ丁寧に聞いてくださり、細かな部分まで配慮していただけたことがとても嬉しかったです。</p><p>私が伝えたい想いやサービスの魅力を汲み取り、素敵な形にしてくださり、仕上がりにも大変満足しています。</p><p>また、こちらからの修正や要望にも快く対応してくださり、<span class="vc-mark">安心してお任せすることができました</span>。</p><p>丁寧なお仕事はもちろん、えみさんのお人柄や誠実さも感じられ、<span class="vc-mark">お願いして本当によかった</span>と思っています。</p><p>これからLPを作成したいと考えている方にも、ぜひおすすめしたいです。</p><p>また機会がありましたら、ぜひお願いしたいと思います。</p><p>本当にありがとうございました。</p></div></div></article>
-          <article class="vc-card vc-blank"><svg class="voice-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#222" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 27c0-10 5-16 12-16s12 6 12 16c0 8-5 15-12 15s-12-7-12-15z"/><path d="M20 25c8 0 16-3 19-9 1 4 3 7 5 8M20 25c-2 9-3 14-7 18M44 25c1 9 3 14 7 18M10 59c2-10 10-14 17-15M54 59c-2-10-10-14-17-15"/></svg><h3>一般社団法人 Shine Seeds Lab 様<span>LP制作・予約システム</span></h3><p>お声は準備中です。</p></article>
-        </div>
-        <div class="voice-nav"><button type="button" aria-current="true">アーヤ 様</button><button type="button">Shine Seeds Lab 様</button></div>
+        <div class="vc-stage"><div class="vc-track">
+          <article class="vc-card"><div class="vc-main"><div class="vc-photo"><svg class="vc-twinkle" style="top:24%;left:-9%;width:38px;height:38px;animation-delay:0s" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/></svg><svg class="vc-twinkle" style="top:16%;right:-9%;width:26px;height:26px;animation-delay:0.9s" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/></svg><svg class="vc-twinkle" style="top:52%;left:-12%;width:20px;height:20px;animation-delay:1.7s" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/></svg><svg class="vc-twinkle" style="bottom:12%;right:-11%;width:34px;height:34px;animation-delay:0.4s" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/></svg><svg class="vc-twinkle" style="top:-5%;right:12%;width:16px;height:16px;animation-delay:2.2s" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/></svg><div class="vc-frame"><div><img src="voice-aya-wide.jpg" alt="アーヤ様" width="1200" height="1200" loading="lazy"></div></div><div class="vc-badge">満足度 <span role="img" aria-label="星5つ">★★★★★</span></div></div><div class="vc-text"><p class="vc-name">アーヤ 様<span>合同会社びりーぶ／LP制作</span></p><h3 class="vc-lead"><span>お願いして</span><span>本当によかった</span></h3><p>えみさん、この度は<span class="vc-mark">素敵なLPを作成してくださり</span>、本当にありがとうございました。</p><p>ご対応も早く、こちらの希望を一つひとつ丁寧に聞いてくださり、細かな部分まで配慮していただけたことがとても嬉しかったです。</p><p>私が伝えたい想いやサービスの魅力を汲み取り、素敵な形にしてくださり、仕上がりにも大変満足しています。</p><p>また、こちらからの修正や要望にも快く対応してくださり、<span class="vc-mark">安心してお任せすることができました</span>。</p><p>丁寧なお仕事はもちろん、えみさんのお人柄や誠実さも感じられ、<span class="vc-mark">お願いして本当によかった</span>と思っています。</p><p>これからLPを作成したいと考えている方にも、ぜひおすすめしたいです。</p><p>また機会がありましたら、ぜひお願いしたいと思います。</p><p>本当にありがとうございました。</p></div></div></article>
+          <article class="vc-card"><div class="vc-main"><div class="vc-photo"><div class="vc-frame"><div><img src="voice-nori.jpg" alt="Shine Seeds Lab様" width="1000" height="1000" loading="lazy"></div></div></div><div class="vc-text"><p class="vc-name">Shine Seeds Lab 様<span>一般社団法人／LP制作・予約システム</span></p><p class="vc-wait">お声は準備中です。</p></div></div></article>
+        </div></div>
       </div>
       <script>
         (function(){
-          var root=document.getElementById('voice'),cards=root.querySelectorAll('.vc-card'),btns=root.querySelectorAll('.voice-nav button');
-          btns.forEach(function(b,i){b.addEventListener('click',function(){
-            cards.forEach(function(c,j){c.classList.toggle('on',i===j)});
-            btns.forEach(function(x,j){x.setAttribute('aria-current',i===j)});
-          })});
+          var root=document.getElementById('voice'),stage=root.querySelector('.vc-stage'),track=root.querySelector('.vc-track'),busy=false,reading=false,x=null,timer;
+          function next(){
+            if(busy)return;busy=true;
+            var first=track.firstElementChild,copy=first.cloneNode(true);
+            copy.querySelectorAll('img').forEach(function(i){i.loading='eager'});
+            track.appendChild(copy);
+            var d=track.children[1].offsetLeft-first.offsetLeft;
+            track.style.transition='transform .8s cubic-bezier(.22,1,.36,1)';
+            track.style.transform='translateX(-'+d+'px)';
+            setTimeout(function(){track.style.transition='none';track.style.transform='none';first.remove();busy=false},850);
+          }
+          function photoInView(){var r=track.firstElementChild.querySelector('.vc-photo').getBoundingClientRect();return r.bottom>innerHeight*.35&&r.top<innerHeight*.65}
+          function start(){clearInterval(timer);if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+            timer=setInterval(function(){if(!document.hidden&&!reading&&photoInView())next()},4000)}
+          stage.addEventListener('mouseover',function(e){reading=!!e.target.closest('.vc-text')});
+          stage.addEventListener('mouseleave',function(){reading=false});
+          stage.addEventListener('click',function(e){var c=e.target.closest('.vc-card');if(c&&c!==track.firstElementChild){next();start()}});
+          stage.addEventListener('touchstart',function(e){x=e.touches[0].clientX},{passive:true});
+          stage.addEventListener('touchend',function(e){if(x!==null&&Math.abs(e.changedTouches[0].clientX-x)>50){next();start()}x=null},{passive:true});
+          start();
         })();
       </script>
     </section>
