@@ -11,7 +11,7 @@
 @keyframes rcPop{0%{transform:scale(0)}70%{transform:scale(1.25)}100%{transform:scale(1)}}
 
 /* hero entrance */
-.hero::after{content:"";position:absolute;width:520px;height:520px;left:-160px;top:-200px;border-radius:50%;background:radial-gradient(circle,rgba(39,91,115,.55),transparent 65%);animation:rcDrift 14s ease-in-out infinite alternate;pointer-events:none;z-index:0}
+.hero::after{content:"";position:absolute;width:520px;height:520px;left:-160px;top:-200px;border-radius:50%;background:radial-gradient(circle,rgba(39,63,115,.55),transparent 65%);animation:rcDrift 14s ease-in-out infinite alternate;pointer-events:none;z-index:0}
 .hero .eyebrow{animation:rcFade .8s .2s both}
 .hero .eyebrow span{animation:rcLine .8s .4s both}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
@@ -43,7 +43,7 @@
 
 /* header */
 .site-header{transition:box-shadow .35s,height .35s}
-.site-header.rc-scrolled{box-shadow:0 8px 28px rgba(16,43,57,.14)}
+.site-header.rc-scrolled{box-shadow:0 8px 28px rgba(16,29,57,.14)}
 .brand-logo{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
 .brand:hover .brand-logo{transform:rotate(-12deg) scale(1.06)}
 .site-nav>a:not(.nav-cta){position:relative}
@@ -61,7 +61,7 @@
 
 /* cards: lift + photo zoom */
 .service-card,.work-card,.price-box{transition:transform .35s,box-shadow .35s}
-.service-card:hover,.work-card:hover,.price-box:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(16,43,57,.12)}
+.service-card:hover,.work-card:hover,.price-box:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(16,29,57,.12)}
 .thumb,.work-image{overflow:hidden}
 .thumb img,.work-image img{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
 .service-card:hover .thumb img,.work-card:hover .work-image img{transform:scale(1.06)}
