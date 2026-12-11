@@ -574,7 +574,7 @@ td small{font-size:15px!important}
 .plan-table td.note,.plan-table td[colspan]{white-space:normal!important}
 @media(max-width:780px){.worry-section .worry-grid{grid-template-columns:minmax(0,1fr)!important}}
 /* 2026-12-04 トップのファーストビュー */
-.hero .hero-grid{min-height:min(760px,calc(100vh - 125px))}
+.hero .hero-grid{min-height:min(760px,calc(100vh - 82px))}
 .hero .hero-content h1{font-family:"Noto Serif JP","Noto Serif CJK JP",serif!important;font-weight:600!important;font-size:clamp(38px,5.2vw,82px)!important;line-height:1.55!important;letter-spacing:.04em;margin:0 0 30px!important}
 .hero .hero-content h1 .ph{display:block;white-space:nowrap}
 .hero .hero-content h1 em{font-style:normal;color:#f7e3a1}
@@ -590,11 +590,11 @@ td small{font-size:15px!important}
 .works-sample + .works-grid{grid-template-columns:minmax(0,640px)!important;justify-content:center}
 /* ファーストビューは、画面の大きさや表示倍率が変わっても画面いっぱいにする */
 @media(min-width:781px) and (min-aspect-ratio:1/1){
-  .hero .hero-grid{min-height:calc(100vh - 125px)}
+  .hero .hero-grid{min-height:calc(100vh - 82px)}
 }
-@media(min-width:1700px) and (min-aspect-ratio:1/1){.hero .hero-grid{min-height:calc(100vh / 1.15 - 125px)}}
-@media(min-width:1950px) and (min-aspect-ratio:1/1){.hero .hero-grid{min-height:calc(100vh / 1.3 - 125px)}}
-@media(min-width:2300px) and (min-aspect-ratio:1/1){.hero .hero-grid{min-height:calc(100vh / 1.5 - 125px)}}
+@media(min-width:1700px) and (min-aspect-ratio:1/1){.hero .hero-grid{min-height:calc(100vh / 1.15 - 82px)}}
+@media(min-width:1950px) and (min-aspect-ratio:1/1){.hero .hero-grid{min-height:calc(100vh / 1.3 - 82px)}}
+@media(min-width:2300px) and (min-aspect-ratio:1/1){.hero .hero-grid{min-height:calc(100vh / 1.5 - 82px)}}
 /* 2026-12-11 ファーストビューの文字組み */
 .hero{container-type:inline-size}
 .hero .hero-content{container-type:normal!important}
