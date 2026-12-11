@@ -208,12 +208,30 @@
     </section>
 
     <section class="section" id="works">
+      <style>
+        .works-marquee{overflow:hidden;padding:12px 0 40px}
+        .works-run{display:flex;width:max-content;animation:works-flow 40s linear infinite}
+        .works-marquee:hover .works-run,.works-marquee:focus-within .works-run,.works-marquee.paused .works-run{animation-play-state:paused}
+        .works-marquee .work-card{flex:0 0 auto;width:min(400px,82vw);margin-right:28px;opacity:1!important;transform:none!important}
+        @keyframes works-flow{to{transform:translateX(-50%)}}
+        @media(prefers-reduced-motion:reduce){.works-marquee{overflow-x:auto}.works-run{animation:none}.works-marquee [aria-hidden="true"]{display:none}}
+      </style>
       <div class="container">
         <div class="section-heading"><h2>制作実績</h2></div>
-        <h3 class="works-label">お客様の制作事例</h3>
-        <div class="works-grid"><article class="work-card"><a class="work-image" href="https://believe2018-sotsugyo.pages.dev/" target="_blank" rel="noopener"><img src="work-aya.jpg" alt="「満たされない私」卒業講座のLP" loading="lazy"></a><div class="work-info"><div class="tags"><span>LP</span><span>公式LINE登録</span></div><h3>合同会社びりーぶ 様</h3><p>「満たされない私」卒業講座のLPです。公式LINEへの登録につながるページをお作りしました。</p><a class="text-link" href="https://believe2018-sotsugyo.pages.dev/" target="_blank" rel="noopener">サイトを見る</a></div></article><article class="work-card"><a class="work-image" href="https://shine-seeds-lab.pages.dev/" target="_blank" rel="noopener"><img src="work-nori.jpg" alt="Shine Seeds Lab 脳幹セラピーLP" loading="lazy"></a><div class="work-info"><div class="tags"><span>LP</span><span>予約システム</span></div><h3>一般社団法人 Shine Seeds Lab 様</h3><p>脳幹セラピーのLPです。予約ページと自動メール、顧客台帳までお作りしました。</p><a class="text-link" href="https://shine-seeds-lab.pages.dev/" target="_blank" rel="noopener">サイトを見る</a></div></article></div>
-        <h3 class="works-label">制作見本</h3>
-        <div class="works-grid"><article class="work-card"><a class="work-image" href="demo/painting/" target="_blank" rel="noopener"><img src="work-painting.jpg" alt="外壁塗装会社 見本ホームページのトップ画面" loading="lazy"></a><div class="work-info"><div class="tags"><span>ホームページ</span><span>外壁塗装</span></div><h3>外壁塗装会社 見本ホームページ</h3><p>施工前後の写真を主役に、選ばれる理由、代表の想い、お問い合わせまでをまとめた見本です。</p><a class="text-link" href="demo/painting/" target="_blank" rel="noopener">見本を見る</a></div></article></div>
+      </div>
+      <div class="works-marquee"><div class="works-run"><article class="work-card"><a class="work-image" href="https://believe2018-sotsugyo.pages.dev/" target="_blank" rel="noopener"><img src="work-aya.jpg" alt="「満たされない私」卒業講座のLP" loading="lazy"></a><div class="work-info"><div class="tags"><span>LP</span><span>公式LINE登録</span></div><h3>合同会社びりーぶ 様</h3><p>「満たされない私」卒業講座のLPです。公式LINEへの登録につながるページをお作りしました。</p><a class="text-link" href="https://believe2018-sotsugyo.pages.dev/" target="_blank" rel="noopener">サイトを見る</a></div></article><article class="work-card"><a class="work-image" href="https://shine-seeds-lab.pages.dev/" target="_blank" rel="noopener"><img src="work-nori.jpg" alt="Shine Seeds Lab 脳幹セラピーLP" loading="lazy"></a><div class="work-info"><div class="tags"><span>LP</span><span>予約システム</span></div><h3>一般社団法人 Shine Seeds Lab 様</h3><p>脳幹セラピーのLPです。予約ページと自動メール、顧客台帳までお作りしました。</p><a class="text-link" href="https://shine-seeds-lab.pages.dev/" target="_blank" rel="noopener">サイトを見る</a></div></article><article class="work-card"><a class="work-image" href="demo/painting/" target="_blank" rel="noopener"><img src="work-painting.jpg" alt="外壁塗装会社 見本ホームページのトップ画面" loading="lazy"></a><div class="work-info"><div class="tags"><span>制作見本</span><span>ホームページ</span><span>外壁塗装</span></div><h3>外壁塗装会社 見本ホームページ</h3><p>施工前後の写真を主役に、選ばれる理由、代表の想い、お問い合わせまでをまとめた見本です。</p><a class="text-link" href="demo/painting/" target="_blank" rel="noopener">見本を見る</a></div></article></div></div>
+      <script>
+        (function(){
+          var box=document.querySelector('.works-marquee'),run=box.firstElementChild,set=Array.prototype.slice.call(run.children);
+          function copy(){set.forEach(function(c){var n=c.cloneNode(true);n.setAttribute('aria-hidden','true');n.querySelectorAll('a').forEach(function(a){a.tabIndex=-1});n.querySelectorAll('img').forEach(function(i){i.loading='eager'});run.appendChild(n)})}
+          var w=set.length*(set[0].offsetWidth+28),k=Math.max(1,Math.ceil(Math.max(window.innerWidth,screen.width)/w));
+          for(var i=1;i<2*k;i++)copy();
+          run.style.animationDuration=(k*w/45)+'s';
+          box.addEventListener('touchstart',function(){box.classList.add('paused')},{passive:true});
+          ['touchend','touchcancel'].forEach(function(e){box.addEventListener(e,function(){box.classList.remove('paused')},{passive:true})});
+        })();
+      </script>
+      <div class="container">
         <p class="demo-note">※見本ホームページは、ライズカラーが自主制作したものです。会社名・実績・お客様の声などは架空のものです。</p>
       </div>
     </section>
